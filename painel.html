@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Painel Financeiro</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+
+</head>
+
+<body>
+
+    <h1>Moda Evangélica Jesus é Fiel</h1>
+
+    <section>
+
+        <h2>Resumo</h2>
+
+        <p>
+            Nº De Vendas:
+            <span id="quantidade">0</span>
+        </p>
+
+        <p>
+            Investido:
+            R$ <span id="gastos">0</span>
+        </p>
+
+        <p>
+            Lucro:
+            R$ <span id="lucro">0</span>
+        </p>
+
+    </section>
+
+    <section>
+
+        <h2>Adicionar Dados</h2>
+
+        <input type="month" id="mes">
+
+        <form id="form">
+
+            <input
+                type="number"
+                id="valor"
+                placeholder="Digite o valor"
+            >
+
+            <select id="tipo">
+
+                <option value="venda">
+                    Venda
+                </option>
+
+                <option value="gastos">
+                    Gasto
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Adicionar
+            </button>
+
+        </form>
+
+    </section>
+
+    <section>
+
+        <h2>Histórico</h2>
+
+        <div id="historico">
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Gráfico Financeiro</h2>
+
+        <canvas id="grafico"></canvas>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
